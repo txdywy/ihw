@@ -1,12 +1,39 @@
 [
   {
-    "id": "rc_822098",
+    "id": "rc_822259",
+    "title": "2013 Hot Wheels Chevy Camaro Special Edition",
+    "summary": "/* Description */",
+    "date": "2026-11-28",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/2013_Hot_Wheels_Chevy_Camaro_Special_Edition",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/5/52/2013_Hot_Wheels_Chevy_Camaro_Special_Edition.jpg/revision/latest?cb=20121120182032"
+  },
+  {
+    "id": "rc_822201",
+    "title": "HW Prototype 12",
+    "summary": "added base codes",
+    "date": "2026-11-28",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/HW_Prototype_12",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cd/HW_Proto_12_Phil_R_Rev160507.jpg/revision/latest?cb=20160509044504"
+  },
+  {
+    "id": "rc_822193",
     "title": "HW Exposed Engines 5-Pack (2022)",
     "summary": "The HW Exposed Engines 5-Pack (HFV90) was released in 2022. left|300px\nThe following castings were in the HW Exposed Engines 5-Pack (HFV90):",
     "date": "2026-11-28",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/HW_Exposed_Engines_5-Pack_(2022)",
     "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c2/2022-5pk_HFV90_HW_Exposed_Engines_r1a.jpg/revision/latest/scale-to-width-down/1200?cb=20250920111253"
+  },
+  {
+    "id": "rc_822132",
+    "title": "Ford Falcon Race Car",
+    "summary": "A car body alone isn't enough to be used as a cover image, and the car is almost unrecognizable, so I put it in the gallery.",
+    "date": "2026-11-28",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/Ford_Falcon_Race_Car",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f7/FFRCBlue.JPG/revision/latest?cb=20180415033015"
   },
   {
     "id": "rc_822042",
@@ -72,15 +99,6 @@
     "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e8/HoneycombBumblebee.jpg/revision/latest/scale-to-width-down/1200?cb=20261114103339"
   },
   {
-    "id": "rc_821539",
-    "title": "HW Prototype 12",
-    "summary": "/* Versions */",
-    "date": "2026-11-26",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/HW_Prototype_12",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cd/HW_Proto_12_Phil_R_Rev160507.jpg/revision/latest?cb=20160509044504"
-  },
-  {
     "id": "rc_821533",
     "title": "Hot Wheels: Infinite Loop",
     "summary": "/* Featured Castings */",
@@ -92,20 +110,11 @@
   {
     "id": "rc_821523",
     "title": "HW Legends 5-Pack (2021)",
-    "summary": "The HW Legends 5-Pack (GTN38) was released in 2021. 150px\nThe following castings were in the HW Legends 5-Pack (GTN38):\nCategory:5-Packs\nCategory:2021 Hot Wheels\nCategory:2021 5-Packs",
+    "summary": "/* Cars */",
     "date": "2026-11-26",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/HW_Legends_5-Pack_(2021)",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b6/GTN38.png.e02f7f09b4aa716e4bc02d68d1057ad8.png/revision/latest?cb=20201216190517"
-  },
-  {
-    "id": "rc_821464",
-    "title": "Racing Culture",
-    "summary": "200px|rightRacing Culture (Assortment No. JJR32) is a new-for-2027, 1:64-scale, adult collector-oriented series. The series depicts real-world race cars of all eras.",
-    "date": "2026-11-25",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Racing_Culture",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9b/RacingCulture.png/revision/latest?cb=20261014002955"
+    "image": null
   },
   {
     "id": "search_183990",
