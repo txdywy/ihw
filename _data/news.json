@@ -1,5 +1,14 @@
 [
   {
+    "id": "rc_822545",
+    "title": "Nissan 300ZX Twin Turbo",
+    "summary": "Again, each release should have it's own row.",
+    "date": "2026-11-30",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/Nissan_300ZX_Twin_Turbo",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/4/44/2019NM16_%28Large%29.JPG/revision/latest/scale-to-width-down/1200?cb=20200712013818"
+  },
+  {
     "id": "rc_822511",
     "title": "HW Flames 5-Pack (2018)",
     "summary": "The HW Flames 5-Pack (FKT64) was released in 2018. The HW Flames 5-Pack includes cars that were voted-for online, all featuring cool flame details!All vehicles were made in Indonesia.",
@@ -101,11 +110,11 @@
   {
     "id": "rc_822023",
     "title": "List of 2027 Hot Wheels new castings",
-    "summary": "Category:2027 Hot Wheels\nCategory:New Castings",
+    "summary": "/* Car Culture */",
     "date": "2026-11-27",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/List_of_2027_Hot_Wheels_new_castings",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3a/HondaRA272.jpg/revision/latest/scale-to-width-down/1200?cb=20261019124501"
+    "image": null
   },
   {
     "id": "search_183990",
@@ -114,6 +123,15 @@
     "date": "2026-11-04",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/2026_Treasure_Hunts_Series",
+    "image": null
+  },
+  {
+    "id": "search_185583",
+    "title": "List of 2026 Hot Wheels (by Series)",
+    "summary": "Latest Hot Wheels information: List of 2026 Hot Wheels (by Series)",
+    "date": "2026-11-30",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels_(by_Series)",
     "image": null
   },
   {
@@ -132,24 +150,6 @@
     "date": "2026-01-21",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/2025_Treasure_Hunts_Series",
-    "image": null
-  },
-  {
-    "id": "search_62345",
-    "title": "2018 Treasure Hunts Series",
-    "summary": "Latest Hot Wheels information: 2018 Treasure Hunts Series",
-    "date": "2025-09-10",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/2018_Treasure_Hunts_Series",
-    "image": null
-  },
-  {
-    "id": "search_185583",
-    "title": "List of 2026 Hot Wheels (by Series)",
-    "summary": "Latest Hot Wheels information: List of 2026 Hot Wheels (by Series)",
-    "date": "2026-11-07",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels_(by_Series)",
     "image": null
   },
   {
