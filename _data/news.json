@@ -1,5 +1,14 @@
 [
   {
+    "id": "rc_823757",
+    "title": "2000 Monte Carlo Stock Car",
+    "summary": "header image should really show the car on its own",
+    "date": "2026-12-05",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/2000_Monte_Carlo_Stock_Car",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/5/55/2000_Chevy_4_Kodak_Max_Film_Monte_Carlo.JPG/revision/latest/scale-to-width-down/1200?cb=20200820214525"
+  },
+  {
     "id": "rc_823694",
     "title": "Tread Air",
     "summary": "changed colums to actually describe build, if MC1 is going to be listed at all it should be on every release",
@@ -105,7 +114,7 @@
     "date": "2026-12-03",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/'83_Chevy_Silverado_(Hot_Wheels_XL)",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/8/87/83_Silverado_XL.jpg/revision/latest/scale-to-width-down/1200?cb=20260329215921"
+    "image": null
   },
   {
     "id": "rc_823278",
@@ -186,42 +195,6 @@
     "date": "2026-12-02",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/HW_Snow_Stormers_5-Pack_(2016)",
-    "image": null
-  },
-  {
-    "id": "rc_823049",
-    "title": "Loop & Jump",
-    "summary": "/* Castings included */",
-    "date": "2026-12-02",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Loop_%26_Jump",
-    "image": null
-  },
-  {
-    "id": "rc_823047",
-    "title": "Hiway Hauler (1992)",
-    "summary": "/* Back of cards */",
-    "date": "2026-12-02",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Hiway_Hauler_(1992)",
-    "image": null
-  },
-  {
-    "id": "rc_823008",
-    "title": "Fast & Furious: Nitro Grid Series (2027)",
-    "summary": "/* Vehicles */",
-    "date": "2026-12-02",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Fast_%26_Furious%3A_Nitro_Grid_Series_(2027)",
-    "image": null
-  },
-  {
-    "id": "rc_822976",
-    "title": "Team Hot Wheels Corkscrew Buggy",
-    "summary": "added base codes",
-    "date": "2026-12-01",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Team_Hot_Wheels_Corkscrew_Buggy",
     "image": null
   },
   {
