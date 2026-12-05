@@ -1,5 +1,23 @@
 [
   {
+    "id": "rc_823694",
+    "title": "Tread Air",
+    "summary": "changed colums to actually describe build, if MC1 is going to be listed at all it should be on every release",
+    "date": "2026-12-05",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/Tread_Air",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2d/Sketch_TreadAir.jpg/revision/latest?cb=20260424223911"
+  },
+  {
+    "id": "rc_823643",
+    "title": "Volkswagen Jetta MK3",
+    "summary": "Not sure why this was changed, the name and number is there on the card in the gallery.",
+    "date": "2026-12-04",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/Volkswagen_Jetta_MK3",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/9/92/FFJetta.JPG/revision/latest/scale-to-width-down/1200?cb=20190721015404"
+  },
+  {
     "id": "rc_823636",
     "title": "Hot Wheels Model Car Kits",
     "summary": "A Model Car Kit is a toy car, usually in 1:32, 1:25 & 1:24 scale that needs to be assembled, glued, painted, and put together to have a finished custom car. Hot Wheels has released many kits for many years under different Model Kit companies such as AMT, Polar Lights, Snaps, Revell, and many more listed below.",
@@ -96,12 +114,12 @@
     "date": "2026-12-03",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/Vandetta",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cb/Vandetta_Greg-P.jpg/revision/latest?cb=20080323195116"
+    "image": null
   },
   {
     "id": "rc_823277",
     "title": "Hot Wheels Spin City™ Drive-thru dilemma",
-    "summary": "#REDIRECT Spin-City Drive-Thru Dilemma\nCategory:Redirects",
+    "summary": "Adding categories",
     "date": "2026-12-03",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/Hot_Wheels_Spin_City%E2%84%A2_Drive-thru_dilemma",
@@ -204,24 +222,6 @@
     "date": "2026-12-01",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/Team_Hot_Wheels_Corkscrew_Buggy",
-    "image": null
-  },
-  {
-    "id": "rc_822935",
-    "title": "HW Pursuit",
-    "summary": "added base code",
-    "date": "2026-12-01",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/HW_Pursuit",
-    "image": null
-  },
-  {
-    "id": "rc_822930",
-    "title": "Lamborghini Sián FKP 37 (Hot Wheels XL)",
-    "summary": "Adding categories",
-    "date": "2026-12-01",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Lamborghini_Si%C3%A1n_FKP_37_(Hot_Wheels_XL)",
     "image": null
   },
   {

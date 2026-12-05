@@ -223,5 +223,14 @@
     "saleDate": "17 November 2026",
     "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fd/RLC_2026_Volkswagen_T1_Rockster_China_JJY61.jpg/revision/latest/scale-to-width-down/1200?cb=20261119212151",
     "url": "https://hotwheels.fandom.com/wiki/2026_HWC/RLC_Releases"
+  },
+  {
+    "id": "rlc_2026_ferrari_312_p",
+    "name": "Ferrari 312 P",
+    "year": 2026,
+    "color": null,
+    "saleDate": "8 December 2026",
+    "image": null,
+    "url": "https://hotwheels.fandom.com/wiki/2026_HWC/RLC_Releases"
   }
 ]
