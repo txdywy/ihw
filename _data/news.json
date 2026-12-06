@@ -1,5 +1,14 @@
 [
   {
+    "id": "rc_823879",
+    "title": "Electric Hot Wheels Racing",
+    "summary": "300px|right\nThe Electric Hot Wheels Racing or Electric Hot Wheels series is a series of Hot Wheel Slot cars that came out mostly in the late 1990s, with some appearances afterwards mostly in tracksets. Slot cars are miniature cars that have motors in them which are powered by a rail system....",
+    "date": "2026-12-06",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/Electric_Hot_Wheels_Racing",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9f/Its_Electric_bogey_wogey.jpg/revision/latest?cb=20240117191757"
+  },
+  {
     "id": "rc_823757",
     "title": "2000 Monte Carlo Stock Car",
     "summary": "header image should really show the car on its own",
@@ -101,11 +110,11 @@
   {
     "id": "rc_823464",
     "title": "List of 1990 Hot Wheels new castings",
-    "summary": "Category:1990 Hot Wheels\nCategory:New Castings",
+    "summary": "/* Mainline */",
     "date": "2026-12-03",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/List_of_1990_Hot_Wheels_new_castings",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b7/Nissan_Custom_Z_RedUH.JPG/revision/latest?cb=20090114210930"
+    "image": null
   },
   {
     "id": "rc_823322",
