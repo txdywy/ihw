@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:38:08.527Z",
+  "lastUpdated": "2026-12-07T00:04:03.485Z",
   "sources": [
     {
       "name": "Hot Wheels Fandom Wiki",
@@ -20,7 +20,7 @@
   "stats": {
     "totalFeatured": 12,
     "totalSeries": 15,
-    "totalNews": 38,
+    "totalNews": 43,
     "totalGallery": 31,
     "totalNewCastings": 60,
     "totalTreasureHunts": 30,
@@ -28,8 +28,8 @@
     "totalElite64": 33,
     "totalSeriesCars": 182,
     "totalSeriesWithCars": 20,
-    "lastUpdated": "2026-12-06T15:38:08.527Z",
-    "totalRequests": 813,
-    "runTimeMs": 406221
+    "lastUpdated": "2026-12-07T00:04:03.485Z",
+    "totalRequests": 815,
+    "runTimeMs": 407309
   }
 }
