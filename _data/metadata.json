@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T07:28:38.070Z",
+  "lastUpdated": "2026-12-08T01:28:23.144Z",
   "sources": [
     {
       "name": "Hot Wheels Fandom Wiki",
@@ -28,8 +28,8 @@
     "totalElite64": 33,
     "totalSeriesCars": 182,
     "totalSeriesWithCars": 20,
-    "lastUpdated": "2026-12-07T07:28:38.070Z",
-    "totalRequests": 813,
-    "runTimeMs": 406706
+    "lastUpdated": "2026-12-08T01:28:23.144Z",
+    "totalRequests": 811,
+    "runTimeMs": 405437
   }
 }
