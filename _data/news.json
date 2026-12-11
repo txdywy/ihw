@@ -1,5 +1,50 @@
 [
   {
+    "id": "rc_825622",
+    "title": "2027 Hot Wheels Boulevard",
+    "summary": "Category:Hot Wheels Boulevard\nCategory:Hot Wheels Boulevard by Year\nCategory:Hot Wheels by Series",
+    "date": "2026-12-11",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/2027_Hot_Wheels_Boulevard",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/c/ce/CadillacCTSVWagon.jpg/revision/latest/scale-to-width-down/1200?cb=20261209120826"
+  },
+  {
+    "id": "rc_825613",
+    "title": "2027 Hot Wheels Monster Trucks",
+    "summary": "Category:2027 Hot Wheels\nCategory:Hot Wheels Monster Trucks",
+    "date": "2026-12-11",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/2027_Hot_Wheels_Monster_Trucks",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d9/Bone_Shaker_GWK02_03.jpg/revision/latest/scale-to-width-down/1200?cb=20210317222547"
+  },
+  {
+    "id": "rc_825558",
+    "title": "2018 Honda Civic Type R",
+    "summary": "P11 for 2021 from short card",
+    "date": "2026-12-11",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/2018_Honda_Civic_Type_R",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e9/18_Civic_R_Red_19.jpg/revision/latest/scale-to-width-down/1200?cb=20190315090509"
+  },
+  {
+    "id": "rc_825520",
+    "title": "Dollar General",
+    "summary": "These Alternate Colored variant Hot Wheel cars are Exclusive to the American store Dollar General:",
+    "date": "2026-12-10",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/Dollar_General",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cd/18_Copo_Camaro_SS_-_2020_Dollar_General_exclusive_color_-_Official.png/revision/latest?cb=20210203205235"
+  },
+  {
+    "id": "rc_825439",
+    "title": "2026 Multi-Pack Exclusives",
+    "summary": "The following vehicles could only be found in Multi-Packs (3, 8, 10, and 20 Packs) in the year 2026. Toy # goes as the following: 3-packs: K5904, 8-packs: HPV78, 9/10-packs: X6999 & 20-packs: H7045. Some multi-pack exclusive vehicles use existing tampo designs but were released with different colors and wheels, these vehicles are mixed into the contents of the multi-pack.",
+    "date": "2026-12-10",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/2026_Multi-Pack_Exclusives",
+    "image": "https://static.wikia.nocookie.net/hotwheels/images/4/42/X6999-nsx-2026.jpg/revision/latest/scale-to-width-down/1200?cb=20260524204333"
+  },
+  {
     "id": "rc_825310",
     "title": "HW City: Shark Chomp Beach",
     "summary": "#REDIRECT Shark Chomp Beach\nCategory:Redirects",
@@ -65,55 +110,46 @@
   {
     "id": "rc_825106",
     "title": "Hot Wheels Infinite Rush",
-    "summary": "Hot Wheels Infinite Rush is a 2026 racing game from the developers behind Hot Wheels Unleashed & Hot Wheels Unleashed 2: Turbocharged. Developed and published by Milestone S.r.l., the game has been released on 10 September 2026, for the Xbox Series X/S, PlayStation 5, Nintendo Switch 2 and Microsoft Windows.",
+    "summary": "/* Upcoming/Unlisted Cars List */",
     "date": "2026-12-09",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/Hot_Wheels_Infinite_Rush",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/4/46/Med_hotwheels_ir_tentacle_bay_2_cfdccd2d-2fdd-4568-9cc4-cee570301639.jpg/revision/latest/scale-to-width-down/1200?cb=20260929191002"
+    "image": null
   },
   {
     "id": "rc_825085",
     "title": "Hot Wheels: Beat That!",
-    "summary": "Hot Wheels: Beat That! is a racing video game released in September 2007 and based on the Hot Wheels toy line manufactured by Mattel. The game was developed by Eutechnyx and published by Activision.",
+    "summary": "Changed the descriptions of several items (also added placeholder \"image not available\" images until someone adds proper image files for the items).",
     "date": "2026-12-09",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/Hot_Wheels%3A_Beat_That!",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/3/32/HWBTBrutalistic.jpg/revision/latest?cb=20150710234736"
+    "image": null
   },
   {
     "id": "rc_825083",
     "title": "Heroes on Hot Wheels",
-    "summary": "Heroes on Hot Wheels was a French-Japanese anime television series dub and adaptation created by Jetlag Productions in partnership with Mattel Entertainment in early 1991 based off of the Michel Vaillant anime television series and characters by Jean Graton. Animation cels were redrawn to feature various Hot Wheels models with an altered script and character names....",
+    "summary": "/* Gallery */",
     "date": "2026-12-09",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/Heroes_on_Hot_Wheels",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a8/MichaelValiant.jpeg/revision/latest?cb=20240716063902"
+    "image": null
   },
   {
     "id": "rc_825070",
     "title": "On The Road",
-    "summary": "Hot Wheels On The Road – Official Trading Card Collection is a 2025 series of collectible Hot Wheels trading cards published by Panini in cooperation with Mattel. The international collection consists of 216 numbered cards, including 48 Special Foil cards and 18 Special Vintage holographic cards, plus six Limited Edition (LE) cards released through promotional products....",
+    "summary": "/* Card types */",
     "date": "2026-12-09",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/On_The_Road",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b2/Panini_Hot_Wheels_On_The_Road_001.jpg/revision/latest/scale-to-width-down/1200?cb=20261207223911"
+    "image": null
   },
   {
     "id": "rc_825069",
     "title": "Cool Classics Mini Collection (2026)",
-    "summary": "Sleek, suave, and timeless, these stunners are legends, on and off the track! Category:2026 Hot Wheels\nCategory:Mainline Segment\nCategory:Hot Wheels by Series\nCategory:Cool Classics Series",
+    "summary": "Replaced content with \"Sleek, suave, and timeless, these stunners are legends, on and off the track! Category:2026 Hot Wheels Category:Mainline Segment Category:Hot Wheels by Series Category:Cool Classics Series\"",
     "date": "2026-12-09",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/Cool_Classics_Mini_Collection_(2026)",
-    "image": "https://static.wikia.nocookie.net/hotwheels/images/1/16/LincolnContinental.jpg/revision/latest/scale-to-width-down/1200?cb=20260311130554"
-  },
-  {
-    "id": "rc_825010",
-    "title": "2027 Hot Wheels Boulevard",
-    "summary": "/* Mix 1 */",
-    "date": "2026-12-09",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/2027_Hot_Wheels_Boulevard",
     "image": null
   },
   {
@@ -144,105 +180,6 @@
     "image": null
   },
   {
-    "id": "rc_824594",
-    "title": "Tornado Jump Crash",
-    "summary": "/* Castings */",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Tornado_Jump_Crash",
-    "image": null
-  },
-  {
-    "id": "rc_824550",
-    "title": "Porsche Carrera GT",
-    "summary": "Speed Machines yellow Carrera GT update",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Porsche_Carrera_GT",
-    "image": null
-  },
-  {
-    "id": "rc_824547",
-    "title": "Period Correct",
-    "summary": "/* Vehicles */",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Period_Correct",
-    "image": null
-  },
-  {
-    "id": "rc_824542",
-    "title": "Mike Vasquez/2026 designs",
-    "summary": "Created page with \"The following is a list of 2026 Hot Wheels tampo designs by Mike Vasquez. {| class=\"wikitable sortable\" style=\"font-size: 85%; text-align: left;\" width=\"100%\" |- ! style=\"border-style: none none solid solid; background:\" |Year ! style=\"border-style: none none solid solid; background:\" |Casting Name ! style=\"border-style: none none solid solid; background:\" |Series Name !...",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Mike_Vasquez%2F2026_designs",
-    "image": null
-  },
-  {
-    "id": "rc_824539",
-    "title": "Mike Vasquez/2025 designs",
-    "summary": "Created page with \"The following is a list of 2025 Hot Wheels tampo designs by Mike Vasquez. {| class=\"wikitable sortable\" style=\"font-size: 85%; text-align: left;\" width=\"100%\" |- ! style=\"border-style: none none solid solid; background:\" |Year ! style=\"border-style: none none solid solid; background:\" |Casting Name ! style=\"border-style: none none solid solid; background:\" |Series Name !...",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Mike_Vasquez%2F2025_designs",
-    "image": null
-  },
-  {
-    "id": "rc_824537",
-    "title": "Mike Vasquez/2024 designs",
-    "summary": "Created page with \"The following is a list of 2024 Hot Wheels tampo designs by Mike Vasquez. {| class=\"wikitable sortable\" style=\"font-size: 85%; text-align: left;\" width=\"100%\" |- ! style=\"border-style: none none solid solid; background:\" |Year ! style=\"border-style: none none solid solid; background:\" |Casting Name ! style=\"border-style: none none solid solid; background:\" |Series Name !...",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Mike_Vasquez%2F2024_designs",
-    "image": null
-  },
-  {
-    "id": "rc_824536",
-    "title": "Mike Vasquez/2023 designs",
-    "summary": "Created page with \"The following is a list of 2023 Hot Wheels tampo designs by Mike Vasquez. {| class=\"wikitable sortable\" style=\"font-size: 85%; text-align: left;\" width=\"100%\" |- ! style=\"border-style: none none solid solid; background:\" |Year ! style=\"border-style: none none solid solid; background:\" |Casting Name ! style=\"border-style: none none solid solid; background:\" |Series Name !...",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Mike_Vasquez%2F2023_designs",
-    "image": null
-  },
-  {
-    "id": "rc_824529",
-    "title": "Jesse Ornelas/2027 designs",
-    "summary": "Created page with \"The following is a list of 2027 Hot Wheels tampo designs by Jesse Ornelas. {| style=\"font-size: 85%; text-align: left;\" class=\"wikitable sortable\" width=\"100%\" |- !style=\"border-style: none none solid solid; |Year !style=\"border-style: none none solid solid; |Casting Name !style=\"border-style: none none solid solid; |Debut Series !...",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Jesse_Ornelas%2F2027_designs",
-    "image": null
-  },
-  {
-    "id": "rc_824528",
-    "title": "Jesse Ornelas/2026 designs",
-    "summary": "Created page with \"The following is a list of 2026 Hot Wheels tampo designs by Jesse Ornelas. {| style=\"font-size: 85%; text-align: left;\" class=\"wikitable sortable\" width=\"100%\" |- !style=\"border-style: none none solid solid; |Year !style=\"border-style: none none solid solid; |Casting Name !style=\"border-style: none none solid solid; |Debut Series !...",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Jesse_Ornelas%2F2026_designs",
-    "image": null
-  },
-  {
-    "id": "rc_824508",
-    "title": "Standard Kart (Mario Kart World)",
-    "summary": "Created page with \" == Description== This casting is a detailed replica of the Standard Kart as featured in Mario Kart World. ==Versions== Standard Kart has come out in the following 1/64 scale versions: {| class=\"wikitable sortable\" style=\"font-size: 85%; text-align: left;\" width=...\"",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/Standard_Kart_(Mario_Kart_World)",
-    "image": null
-  },
-  {
-    "id": "rc_824470",
-    "title": "List of 2026 Hot Wheels (by Series)",
-    "summary": "/* Drop Tops */",
-    "date": "2026-12-08",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels_(by_Series)",
-    "image": null
-  },
-  {
     "id": "search_183990",
     "title": "2026 Treasure Hunts Series",
     "summary": "Latest Hot Wheels information: 2026 Treasure Hunts Series",
@@ -261,6 +198,15 @@
     "image": null
   },
   {
+    "id": "search_185583",
+    "title": "List of 2026 Hot Wheels (by Series)",
+    "summary": "Latest Hot Wheels information: List of 2026 Hot Wheels (by Series)",
+    "date": "2026-12-08",
+    "source": "Hot Wheels Wiki",
+    "url": "https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels_(by_Series)",
+    "image": null
+  },
+  {
     "id": "search_185581",
     "title": "2026 New Models",
     "summary": "Latest Hot Wheels information: 2026 New Models",
@@ -276,15 +222,6 @@
     "date": "2026-11-14",
     "source": "Hot Wheels Wiki",
     "url": "https://hotwheels.fandom.com/wiki/2026_Car_Culture",
-    "image": null
-  },
-  {
-    "id": "search_193413",
-    "title": "HW-26",
-    "summary": "Latest Hot Wheels information: HW-26",
-    "date": "2026-12-02",
-    "source": "Hot Wheels Wiki",
-    "url": "https://hotwheels.fandom.com/wiki/HW-26",
     "image": null
   },
   {
